@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="1885">
+        <Style id="1888">
+            <LineStyle id="1889">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>5</width>
+            </LineStyle>
+        </Style>
+        <name>Tactical Live Feed</name>
+        <Placemark id="1887">
+            <name>LAC/LOC Border</name>
+            <styleUrl>#1888</styleUrl>
+            <LineString id="1886">
+                <coordinates>78.782919,33.759406,0.0 78.421278,33.377942,0.0</coordinates>
+            </LineString>
+        </Placemark>
+        <Folder id="1890">
+            <Style id="1893">
+                <IconStyle id="1894">
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="1895">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="1898">
+                <LineStyle id="1899">
+                    <color>ffffff00</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <name>AlphaTeam</name>
+            <Placemark id="1892">
+                <name>AlphaTeam (55%)</name>
+                <styleUrl>#1893</styleUrl>
+                <Point id="1891">
+                    <coordinates>78.6837475,33.7845068,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="1897">
+                <name>Trail</name>
+                <styleUrl>#1898</styleUrl>
+                <LineString id="1896">
+                    <coordinates>78.68351399,33.78417338,0.0 78.68346566,33.7842102,0.0 78.68352331,33.7842284,0.0 78.68343216,33.78425224,0.0 78.6837431,33.7845074,0.0 78.6837411,33.7845082,0.0 78.68351128,33.78432613,0.0 78.6837583,33.784512,0.0 78.68324215,33.78422541,0.0 78.6837473,33.7845103,0.0 78.6837475,33.7845068,0.0</coordinates>
+                </LineString>
+            </Placemark>
+        </Folder>
+        <Folder id="1900">
+            <Style id="1903">
+                <IconStyle id="1904">
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="1905">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="1908">
+                <LineStyle id="1909">
+                    <color>ff008000</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <name>BravoTeam</name>
+            <Placemark id="1902">
+                <name>BravoTeam (39%)</name>
+                <styleUrl>#1903</styleUrl>
+                <Point id="1901">
+                    <coordinates>78.68318166666667,33.784380000000006,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="1907">
+                <name>Trail</name>
+                <styleUrl>#1908</styleUrl>
+                <LineString id="1906">
+                    <coordinates>78.6836435,33.784505,0.0 78.68346333333334,33.784555,0.0 78.68298499999999,33.78423333333333,0.0 78.68318166666667,33.784380000000006,0.0</coordinates>
+                </LineString>
+            </Placemark>
+        </Folder>
+        <Folder id="1910">
+            <Style id="1913">
+                <IconStyle id="1914">
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="1915">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="1918">
+                <LineStyle id="1919">
+                    <color>ffff00ff</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <name>CharlieTeam</name>
+            <Placemark id="1912">
+                <name>CharlieTeam (18%)</name>
+                <styleUrl>#1913</styleUrl>
+                <Point id="1911">
+                    <coordinates>78.6836035,33.78448438,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="1917">
+                <name>Trail</name>
+                <styleUrl>#1918</styleUrl>
+                <LineString id="1916">
+                    <coordinates>78.6837473,33.7845671,0.0 78.68343496,33.78419629,0.0 78.6835678,33.7844913,0.0 78.683566,33.784492,0.0 78.68315928,33.78439982,0.0 78.68319828,33.78450559,0.0 78.6836035,33.78448438,0.0</coordinates>
+                </LineString>
+            </Placemark>
+        </Folder>
+        <Folder id="1920">
+            <Style id="1923">
+                <IconStyle id="1924">
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="1925">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="1928">
+                <LineStyle id="1929">
+                    <color>ff00a5ff</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <name>DeltaTeam</name>
+            <Placemark id="1922">
+                <name>DeltaTeam (45%)</name>
+                <styleUrl>#1923</styleUrl>
+                <Point id="1921">
+                    <coordinates>78.68490035,33.78502011,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="1927">
+                <name>Trail</name>
+                <styleUrl>#1928</styleUrl>
+                <LineString id="1926">
+                    <coordinates>78.6832282,33.7844489,0.0 78.6836304,33.7844949,0.0 78.6837486,33.7845878,0.0 78.68353203,33.78428632,0.0 78.68336742,33.78467681,0.0 78.68376641,33.78472984,0.0 78.68492934,33.78510324,0.0 78.68490035,33.78502011,0.0</coordinates>
+                </LineString>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>
